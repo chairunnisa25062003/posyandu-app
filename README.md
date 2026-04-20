@@ -1,44 +1,40 @@
-# 🍼 Sistem Informasi Posyandu (Laravel CRUD)
+# Sistem Informasi Posyandu
 
-Project ini adalah aplikasi web berbasis Laravel untuk mengelola data bayi di posyandu.
-
----
-
-## ✨ Fitur
-- Tambah data bayi
-- Menampilkan data bayi
-- Edit data bayi
-- Hapus data bayi
+Project ini dibuat untuk mengelola data bayi di posyandu menggunakan Laravel.
 
 ---
 
-## 📋 Data yang dikelola
-- Nama Bayi
+## Apa saja yang bisa dilakukan?
+- Menambah data bayi baru
+- Melihat daftar data bayi
+- Mengubah data bayi kalau ada yang salah
+- Menghapus data bayi
+
+---
+
+## Data yang disimpan
+- Nama bayi
 - NIK
-- Nama Ibu
-- Tanggal Lahir
-- Jenis Kelamin
-- Panjang Badan
-- Berat Badan
+- Nama ibu
+- Tanggal lahir
+- Jenis kelamin
+- Panjang badan
+- Berat badan
 
 ---
 
-## 🛠️ Teknologi
-- Laravel 12
-- PHP 8
+## Teknologi yang dipakai
+- Laravel
+- PHP
 - MySQL
-- Bootstrap
+- Bootstrap (tambahan biar tampilan menarik dan sedikit rapi)
 
 ---
 
-## 🚀 Cara menjalankan
-1. composer install
-2. copy .env
-3. setting database
-4. php artisan migrate
-5. php artisan serve
+## Tentang project ini
+Project ini dibuat sebagai latihan CRUD (Create, Read, Update, Delete).
 
 ---
 
-## 👩‍💻 Developer
-Chairunnisa_Prasanti
+## Dibuat oleh
+chairunnisa
